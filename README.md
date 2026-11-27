@@ -59,7 +59,9 @@ Something new is cooking. Stay tuned! 👀
 ## 📬 Let's Connect
 
 [![Instagram](https://img.shields.io/badge/Instagram-Follow%20me-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/1111ardt_/)
+[![X.] (https://www.facebook.com/adit.zico.3).  
 
 ---
+
 
 🚀 *Learn. Experiment. Build. Repeat.*
